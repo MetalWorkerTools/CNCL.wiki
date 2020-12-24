@@ -1,4 +1,4 @@
 [Home](https://github.com/MetalWorkerTools/CNCL/wiki) 
-[Hardware Compatibility](https://github.com/MetalWorkerTools/CNCL/wiki/HardwareCompatibilityList) 
+[Hardware Compatibility](https://github.com/MetalWorkerTools/CNCL/wiki/HardwareCompatibilityList)  
 [Version Information](https://github.com/MetalWorkerTools/CNCL/wiki/Version-Information)  
 [Privacy Policy](https://github.com/MetalWorkerTools/CNCL/wiki/Privacy-Policy)  
