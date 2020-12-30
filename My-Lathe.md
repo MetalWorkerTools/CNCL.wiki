@@ -10,18 +10,18 @@ The items marked * will be added soon
 The items marked ** are needed for CNC conversion  
 The items marked *** are optional for CNC conversion (Stepper controlled threading, knurling, broaching)  
 
-- Extending the spindle back to prevent swarf entering the gearbox
-- Changing the cross slide nut fixation to increase rigidity
-- Changing the carriage saddle press boards to increase rigidity
-- Adding carriage gear cover to prevent swarf entering the gears
-** - Adding a stepper to the Z-axis (carriage), in 2020 upgraded to 1.26 Nm Nema23
-** - Adding a stepper to the X-axis (cross slide), planned to upgrade to 1.26 Nm Nema23
-***- Adding a stepper to the C-axis (spindle)
-** - Connection the steppers to TB6600 drivers
-** - Connecting the TB6600 drivers to the GRBL controller (Arduino)
-- Cooling the TB6600 drivers
-- Adding wireless communication to the GRBL controller (ESP8266 station)
-- Selecting a power supply
-- Adding proximity switches for spindle sync threading
-* - Making a "quick fix" tool holder
-* - Making a collet holder ER32 & J7316A
+- [Extending the spindle back to prevent swarf entering the gearbox](https://github.com/MetalWorkerTools/CNCL/tree/main/My%20Lathe/SpindleSync)
+- [Changing the cross slide nut fixation to increase rigidity](https://github.com/MetalWorkerTools/CNCL/tree/main/My%20Lathe/Cross%20Slide%20Spindle%20Nut)
+- [Changing the carriage saddle press boards to increase rigidity](https://github.com/MetalWorkerTools/CNCL/tree/main/My%20Lathe/Carriage%20Saddle%20Press%20Board)
+- [Adding carriage gear cover to prevent swarf entering the gears](https://github.com/MetalWorkerTools/CNCL/tree/main/My%20Lathe/Carriage%20Gear%20Cover)  
+- ** [Adding a stepper to the Z-axis (carriage)](https://github.com/MetalWorkerTools/CNCL/tree/main/My%20Lathe/Stepper%20Mount%20Carriage), in 2020 upgraded to 1.26 Nm Nema23
+- ** [Adding a stepper to the X-axis (cross slide)](https://github.com/MetalWorkerTools/CNCL/tree/main/My%20Lathe/Stepper%20Mount%20Cross%20Slide) , planned to upgrade to 1.26 Nm Nema23
+- *** [Adding a stepper to the C-axis (spindle)](https://github.com/MetalWorkerTools/CNCL/tree/main/My%20Lathe/Stepper%20Mount%20Spindle)
+- ** [Connection the steppers to TB6600 drivers](https://github.com/MetalWorkerTools/CNCL/tree/main/My%20Lathe/Connecting%20Steppers%20to%20drivers)
+- ** [Connecting the TB6600 drivers to the GRBL controller (Arduino)](https://github.com/MetalWorkerTools/CNCL/tree/main/My%20Lathe/Connecting%20Drivers%20To%20GRBL%20controller)
+- [Cooling the TB6600 drivers](https://github.com/MetalWorkerTools/CNCL/tree/main/My%20Lathe/Cooling%20the%20TB6600%20drivers)
+- [Adding wireless communication to the GRBL controller (ESP8266 station)](https://github.com/MetalWorkerTools/CNCL/tree/main/My%20Lathe/WireLess%20Connections)
+- [Selecting a power supply](https://github.com/MetalWorkerTools/CNCL/tree/main/My%20Lathe/Selecting%20a%20Power%20Supply)
+- [Making a "quick fix" tool holder](https://github.com/MetalWorkerTools/CNCL/tree/main/My%20Lathe/Quick%20Change%20Tool%20Post)
+- *Adding proximity switches for spindle sync threading
+- *Making a collet holder ER32 & J7316A
