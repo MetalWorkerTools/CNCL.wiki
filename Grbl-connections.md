@@ -1,4 +1,3 @@
-# Grbl Connections
 Grbl controllers can be connected using USB, Bluetooth or WiFi.
 
 ## Grbl USB connection
