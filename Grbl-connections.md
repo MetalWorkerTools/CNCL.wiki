@@ -24,7 +24,7 @@ The serial port on the Arduino can be used to connect a Bluetooth module. I trie
 The Bluetooth communication can be tested using a program like **BT-serial**.
 
 ## Configuring Bluetooth 
-The Bluetooth modules needs to be configured (Baud rate). This can be done using the Arduino and a [Level converter](https://github.com/MetalWorkerTools/CNCL/wiki/Grbl-connections#Level converter and breakout boards), but it is easier to use a USB to serial adapter and a terminal 
+The Bluetooth modules needs to be configured (Baud rate). This can be done using the Arduino and a [Level converter](https://github.com/MetalWorkerTools/CNCL/wiki/Grbl-connections#level-converter-and-breakout-boards), but it is easier to use a USB to serial adapter and a terminal 
 program like CoolTerm. 
 
 ## Level converter and breakout boards
@@ -32,7 +32,7 @@ The HC0X and ESP8266 modules accept max 3.3 volts inputs. A straight connection 
 If can not make your own boards, buy a level converter they are cheap (less then 1$ on eBay) and easy to use. Buy the BOB-12009 from SparkFun or look on eBay. 
 
 ## Arduino  Uno Shield 
-For the Arduino I made a [Shield](https://github.com/MetalWorkerTools/CNCL/tree/main/Grbl%20Connections) for connecting the stepper drivers and added an IDC6 connector for connecting a wireless (Bluetooth or WiFi) module. 
+For the Arduino I made a [Shield](https://github.com/MetalWorkerTools/CNCL/tree/main/Grbl%20Connections/ArduinoShield%20V01) for connecting the stepper drivers and added an IDC6 connector for connecting a wireless (Bluetooth or WiFi) module. 
 
 ## Boards and Schematics 
 All [boards and Schematics](https://github.com/MetalWorkerTools/CNCL/tree/main/Grbl%20Connections) are included as Eagle files. 
