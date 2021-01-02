@@ -29,7 +29,7 @@ program like CoolTerm.
 
 ## Level converter and breakout boards
 The HC0X and ESP8266 modules accept max 3.3 volts inputs. A straight connection to the Arduino will destroy them. To connect these modules you need a level converter on the RX input of the modules. Because a mistake is done easy, I also use a level converter on the TX output of the modules. For easy connection I made [breakout boards](https://github.com/MetalWorkerTools/CNCL/tree/main/Grbl%20Connections) with level converters and an IDC6 (flat cable connector).   
-If can not make your own boards, buy a level converter they are cheap (less then 1$ on eBay) and easy to use. Buy the BOB-12009 from SparkFun or look on eBay. 
+If can not make your own boards, buy a level converter they are cheap and easy to use. Buy the BOB-12009 from SparkFun or look on eBay. 
 
 ## Arduino  Uno Shield 
 For the Arduino I made a [Shield](https://github.com/MetalWorkerTools/CNCL/tree/main/Grbl%20Connections/ArduinoShield%20V01) for connecting the stepper drivers and added an IDC6 connector for connecting a wireless (Bluetooth or WiFi) module. 
