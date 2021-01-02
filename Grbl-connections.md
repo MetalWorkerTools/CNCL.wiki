@@ -4,13 +4,15 @@ Grbl controllers can be connected using USB, Bluetooth or WiFi.
 The easiest way to connect the GRB controller to a computer (tablet) is using an USB connection. This is always a good starting point. Use the shortest cable possible and keep the USB cable away from the stepper cables. If the USB connection works fine, you could try to connect to Bluetooth or WiFi. 
 
 ## Grbl WiFi connection
-WiFi is super fast and works very reliable in my 8m x 2m shop. For the WiFi connection I use an ESP8266 module (less then 3$ on eBay). This module needs to be flashed with [firmware](https://github.com/MetalWorkerTools/CNCL/tree/main/Grbl%20Connections/ESP8266Station%20Firmware). This can be done by using the Arduino IDE and a cheap USB to Serial adapter. There is also an Arduino with build in ESP8266 module. This works really well and this is my preferred solution. It is supplied by [robotdyn](https://robotdyn.com/) and also available on eBay (UNO WiFi R3 ATmega328P ESP8266, 32Mb flash, USB-TTL CH340G, Micro-USB).  
+WiFi is super fast and works very reliable in my 8m x 2m shop. For the WiFi connection I use an ESP8266 module (less then 3$ on eBay).  
+There is also an Arduino (Uno and Mega) with an onboard ESP8266 module. This works really well and this is my preferred solution. It is supplied by [robotdyn](https://robotdyn.com/) and also available on eBay (search for UNO WiFi R3 ESP8266).  
 
 ## ESP8266 WiFi firmware
-The ESP8266 module [firmware](https://github.com/MetalWorkerTools/CNCL/tree/main/Grbl%20Connections/ESP8266Station%20Firmware) needs to be flashed. I have made a small Arduino firmware program [ESP8266Station](https://github.com/MetalWorkerTools/CNCL/tree/main/Grbl%20Connections/ESP8266Station%20Firmware). This program supports MDNS and LLNMR so the module can be accessed by the HostName set in the program. Along with this program comes a small [manual](https://github.com/MetalWorkerTools/CNCL/blob/main/Grbl%20Connections/ESP8266Station.pdf) for flashing the ESP8266 using the Arduino IDE.
+The ESP8266 module [firmware](https://github.com/MetalWorkerTools/CNCL/tree/main/Grbl%20Connections/ESP8266Station%20Firmware) needs to be flashed with [firmware](https://github.com/MetalWorkerTools/CNCL/tree/main/Grbl%20Connections/ESP8266Station%20Firmware). This can be done by using the Arduino IDE and a cheap USB to Serial adapter. 
+I have made a small Arduino firmware program [ESP8266Station](https://github.com/MetalWorkerTools/CNCL/tree/main/Grbl%20Connections/ESP8266Station%20Firmware). This firmware supports MDNS and LLNMR so the WiFi module can be accessed by the HostName set in the program. Along with this program comes a small [manual](https://github.com/MetalWorkerTools/CNCL/blob/main/Grbl%20Connections/ESP8266Station.pdf) for flashing the [firmware](https://github.com/MetalWorkerTools/CNCL/tree/main/Grbl%20Connections/ESP8266Station%20Firmware) using the Arduino IDE.
  
 ## Configuring WiFi
-The ESP8266Station firmware works in "Transparent Mode", It simply passes the data. Configuration is done by adjusting a few settings in the program before flashing. After flashing the firmware the module can be accessed by the HostName you set in the program. 
+The ESP8266Station firmware works in "Transparent Mode", It simply passes the data. Configuration is done by adjusting a few settings in the program before flashing. After flashing the firmware the module can be accessed by the HostName you set in the program. Read the [manual](https://github.com/MetalWorkerTools/CNCL/blob/main/Grbl%20Connections/ESP8266Station.pdf) for more information.
 
 ## USB to Serial adapter
 To flash the firmware on a ESP8266 WiFi or CHxx bluetooth module, you need an USB to Serial adapter. I use a CP2102 or CH340 module that you can buy for less than 2$ on eBay. These modules come with a 3V3 power supply you can use to power the ESP8266 or HC-0X module for configuration (only). 
@@ -18,7 +20,7 @@ You can use 4 (Dupont) patch cables for the connection, but I also made a breako
 
 
 ## Grbl Bluetooth connection
-The serial port on the Arduino can be used to connect a Bluetooth module. I tried the cheap, less than 3$ on eBay, HC05, HC04 and the SPP-C modules. All work well but the HC-05 module is my favorite because its fast communication and easy to configuration. To connect the Bluetooth module to the Arduino you also need a level converter.  
+The serial port on the Arduino can be used to connect a Bluetooth module. I tried the cheap, less than 3$ on eBay, HC05, HC04 and the SPP-C modules. All work well but the HC-05 module is my favorite because its fast communication and easy to configuration. To connect the Bluetooth module to the Arduino you need a level converter.  
 The Bluetooth communication can be tested using BT-serial.
 
 ## Configuring Bluetooth 
