@@ -24,7 +24,7 @@ The serial port on the Arduino can be used to connect a Bluetooth module. I trie
 The Bluetooth communication can be tested using a program like **BT-serial**.
 
 ## Configuring Bluetooth 
-The Bluetooth modules needs to be configured (Baud rate). This can be done using the Arduino and a [level converter](https://github.com/MetalWorkerTools/CNCL/wiki/Grbl-connections#level-converters), but it is easier to use a USB to serial adapter and a terminal 
+The Bluetooth modules needs to be configured (Baud rate). This can be done using the Arduino and a [Level converter](https://github.com/MetalWorkerTools/CNCL/wiki/Grbl-connections#Level converter and breakout boards), but it is easier to use a USB to serial adapter and a terminal 
 program like CoolTerm. 
 
 ## Level converter and breakout boards
