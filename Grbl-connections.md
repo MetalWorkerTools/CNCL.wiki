@@ -20,25 +20,19 @@ You can use 4 (Dupont) patch cables for the connection, but I also made a breako
 
 
 ## Grbl Bluetooth connection
-The serial port on the Arduino can be used to connect a Bluetooth module. I tried the cheap, less than 3$ on eBay, HC05, HC04 and the SPP-C modules. All work well but the HC-05 module is my favorite because its fast communication and easy to configuration. To connect the Bluetooth module to the Arduino you need a level converter.  
-The Bluetooth communication can be tested using BT-serial.
+The serial port on the Arduino can be used to connect a Bluetooth module. I tried the cheap, less than 3$ on eBay, HC05, HC04 and the SPP-C modules. All work well but the HC-05 module is my favorite because its fast communication and easy to configuration. To connect the Bluetooth module to the Arduino you need a [level converter](https://github.com/MetalWorkerTools/CNCL/wiki/Grbl-connections#level-converters).  
+The Bluetooth communication can be tested using a program like **BT-serial**.
 
 ## Configuring Bluetooth 
-These Bluetooth modules needs to be configured (Baud rate). This can be done using the 
-Arduino and level converters, but it is easier to use a USB to serial adapter and a terminal 
+The Bluetooth modules needs to be configured (Baud rate). This can be done using the Arduino and a [level converter](https://github.com/MetalWorkerTools/CNCL/wiki/Grbl-connections#level-converters), but it is easier to use a USB to serial adapter and a terminal 
 program like CoolTerm. 
 
-
-
-## Level converters
-The HC0X and ESP8266 modules accept max 3.3 volts inputs. A straight connection to the Arduino will destroy them To connect you need a level converter on the RX input of the modules. Because a mistake is done easy, I also use a level converter on the TX output of the modules. For easy connection I made breakout boards with level converters and an IDC6 (flatcable connector).   
+## Level converter and breakout boards
+The HC0X and ESP8266 modules accept max 3.3 volts inputs. A straight connection to the Arduino will destroy them. To connect these modules you need a level converter on the RX input of the modules. Because a mistake is done easy, I also use a level converter on the TX output of the modules. For easy connection I made [breakout boards](https://github.com/MetalWorkerTools/CNCL/tree/main/Grbl%20Connections) with level converters and an IDC6 (flat cable connector).   
 If can not make your own boards, buy a level converter they are cheap (less then 1$ on eBay) and easy to use. Buy the BOB-12009 from SparkFun or look on eBay. 
 
-## Breakout board 
-For all modules (HC0X, ESP8266 and CP2101) I designed a breakout board having a IDC6 (flat cable) connector, level converters on the input and output and a 3V3 power supply. All breakout boards have the same pin out on the IDC6 connector what makes it easy to change them.
- 
 ## Arduino  Uno Shield 
-For the Arduino I made a shield for connecting the stepper drivers and added an IDC6 connector for connecting a wireless (Bluetooth or Wi-Fi) module. 
+For the Arduino I made a [Shield](https://github.com/MetalWorkerTools/CNCL/tree/main/Grbl%20Connections) for connecting the stepper drivers and added an IDC6 connector for connecting a wireless (Bluetooth or WiFi) module. 
 
 ## Boards and Schematics 
-All boards and Schematic are included as Eagle files. 
+All [boards and Schematics](https://github.com/MetalWorkerTools/CNCL/tree/main/Grbl%20Connections) are included as Eagle files. 
