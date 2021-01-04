@@ -23,5 +23,5 @@ The items marked *** are optional for CNC conversion (Stepper controlled threadi
 - [Adding wireless communication to the GRBL controller (ESP8266 station)](https://github.com/MetalWorkerTools/CNCL/tree/main/My%20Lathe/WireLess%20Connections)
 - [Selecting a power supply](https://github.com/MetalWorkerTools/CNCL/tree/main/My%20Lathe/Selecting%20a%20Power%20Supply)
 - [Making a "quick fix" tool holder](https://github.com/MetalWorkerTools/CNCL/tree/main/My%20Lathe/Quick%20Change%20Tool%20Post)
-- *Adding proximity switches for spindle sync threading
+- [Adding proximity switches for spindle sync threading](https://github.com/MetalWorkerTools/CNCL/blob/main/My%20Lathe/SpindleSync/SpindleSync.pdf)
 - *Making a collet holder ER32 & J7316A
