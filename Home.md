@@ -8,11 +8,10 @@ If you ever wanted to start with CNC, this is the easy and affordable way to do 
 [CNCL](https://www.microsoft.com/store/apps/9P42TB5T697H) is available from the Microsoft Store.
 <p>&nbsp;</p> 
 
-## Version 2.3.61 is released on 12-2020  
+## Version 2.3.63 is released on 01-2021  
 
 ### New in this version:
-* Fixed bug in Taper task not recalculating End Ø when Start Ø, Start Z or End Z changed.
-* Changed the support site to GitHub.
+* Added a drilling task. Drilling modes Center (center drilling), Basic (normal drilling) and Peck (peck drilling) are implemented. Others will follow.
   
 <p>&nbsp;</p>  
 
