@@ -1,3 +1,5 @@
+## Version 2.3.63 01-2021  
+* Added a drilling task. Drilling modes Center (center drilling), Basic (normal drilling) and Peck (peck drilling) are implemented, others will follow.
 ## Version 2.3.61 12-2020: 
 * Fixed bug in Taper task not recalculating End Ø when Start Ø, Start Z or End Z changed.
 * Changed the support site to GitHub.  
