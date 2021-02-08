@@ -8,10 +8,10 @@ If you ever wanted to start with CNC, this is the easy and affordable way to do 
 [CNCL](https://www.microsoft.com/store/apps/9P42TB5T697H) is available from the Microsoft Store.
 <p>&nbsp;</p> 
 
-## Version 2.3.63 is released on 01-2021  
-
+## Version 2.3.65 is released on 02-2021:
 ### New in this version:
-* Added a drilling task. Drilling modes Center (center drilling), Basic (normal drilling) and Peck (peck drilling) are implemented. Others will follow.
+* Added a Chip Breaker Dwell and Chip Breaker Retract to the Drilling task. Reaming will follow.
+* Changed Threading SS to start at the Home Position (acceleration) so that Start Position Z can be used in the depending tasks (SDTS).
   
 <p>&nbsp;</p>  
 
