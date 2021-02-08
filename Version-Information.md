@@ -1,3 +1,6 @@
+## Version 2.3.65 02-2021:
+* Added a Chip Breaker Dwell and Chip Breaker Retract to the Drilling task. Reaming will follow.
+* Changed Threading SS to start at the Home Position (acceleration) so that Start Position Z can be set in the depending tasks (SDTS).
 ## Version 2.3.63 01-2021  
 * Added a drilling task. Drilling modes Center (center drilling), Basic (normal drilling) and Peck (peck drilling) are implemented, others will follow.
 ## Version 2.3.61 12-2020: 
