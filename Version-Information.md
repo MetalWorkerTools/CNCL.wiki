@@ -1,3 +1,7 @@
+##  Version 2.3.67 03-2021:
+* Added mode Reaming and Reaming Peck to the Drilling task.
+* Changed Threading to start (acceleration) at the Home Position so that Start Position Z can be used in the depending tasks (SDTS).
+* Fixed bug, recalculating taper when changing end diameter could sometimes cause a crash.
 ## Version 2.3.65 02-2021:
 * Added a Chip Breaker Dwell and Chip Breaker Retract to the Drilling task. Reaming will follow.
 * Changed Threading SS to start at the Home Position (acceleration) so that Start Position Z can be set in the depending tasks (SDTS).
