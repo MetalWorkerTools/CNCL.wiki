@@ -8,11 +8,12 @@ If you ever wanted to start with CNC, this is the easy and affordable way to do 
 [CNCL](https://www.microsoft.com/store/apps/9P42TB5T697H) is available from the Microsoft Store.
 <p>&nbsp;</p> 
 
-## Version 2.3.65 is released on 02-2021:
+##  Version 2.3.67 is released on 03-2021:
 ### New in this version:
-* Added a Chip Breaker Dwell and Chip Breaker Retract to the Drilling task. Reaming will follow.
-* Changed Threading SS to start at the Home Position (acceleration) so that Start Position Z can be used in the depending tasks (SDTS).
-  
+* Added mode Reaming and Reaming Peck to the Drilling task.
+* Changed Threading to start (acceleration) at the Home Position so that Start Position Z can be used in the depending tasks (SDTS).
+* Fixed bug, recalculating taper when changing end diameter could sometimes cause a crash.
+
 <p>&nbsp;</p>  
 
 ## Use [**Issues**](https://github.com/MetalWorkerTools/CNCL/issues) to report a bug or request a feature 
