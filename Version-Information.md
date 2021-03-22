@@ -1,3 +1,11 @@
+##  Version 2.3.69 03-2021:
+* Added turning a radius smaller than the workpiece radius to the Radius task for turning a contact angle bearing.
+* Added a check that Start Ø must be unequal to Home Ø.
+* Added a check that Start X/Z must be unequal to Home X/Z.
+* Added processing of CVC changes during AutoCut in the Threading SS task.
+* Made the description box in the SetupTools task wider.
+* Fixed bug trial license not working anymore.
+
 ##  Version 2.3.67 03-2021:
 * Added mode Reaming and Reaming Peck to the Drilling task.
 * Changed Threading to start (acceleration) at the Home Position so that Start Position Z can be used in the depending tasks (SDTS).
