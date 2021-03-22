@@ -8,12 +8,15 @@ If you ever wanted to start with CNC, this is the easy and affordable way to do 
 [CNCL](https://www.microsoft.com/store/apps/9P42TB5T697H) is available from the Microsoft Store.
 <p>&nbsp;</p> 
 
-##  Version 2.3.67 is released on 03-2021:
+##  Version 2.3.69 03-2021 is released on 03-2021:
 ### New in this version:
-* Added mode Reaming and Reaming Peck to the Drilling task.
-* Changed Threading to start (acceleration) at the Home Position so that Start Position Z can be used in the depending tasks (SDTS).
-* Fixed bug, recalculating taper when changing end diameter could sometimes cause a crash.
 
+* Added turning a radius smaller than the workpiece radius to the Radius task for turning a contact angle bearing.
+* Added a check that Start Ø must be unequal to Home Ø.
+* Added a check that Start X/Z must be unequal to Home X/Z.
+* Added processing of CVC changes during AutoCut in the Threading SS task.
+* Made the description box in the SetupTools task wider.
+* Fixed bug trial license not working anymore.
 <p>&nbsp;</p>  
 
 ## Use [**Issues**](https://github.com/MetalWorkerTools/CNCL/issues) to report a bug or request a feature 
