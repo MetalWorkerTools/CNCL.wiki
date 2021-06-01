@@ -1,5 +1,5 @@
 ##  Version 2.3.71 06-2021:
-* I can’t get a new version released by Microsoft that has a trial option **and** usage license options. To avoid wasting any more time I have decided to drop the one year and permanent usage licenses. All current an new owners of an app license can use the app without limitations.
+* I can’t get a new version released by Microsoft that has a trial option **and** usage license options. To avoid wasting any more time I have decided to drop the one year and permanent usage licenses. All current and new owners of an app license can use the app without limitations.
 * Added an Engraving task for engraving dials
 Mono space font, orientation left to right or Clockwise, limited characters 0123456789.,-+/ \"°Ø iI| ┤├
 For this task there is an instruction video. Select the Engraving task, press the help button and press the video icon. This will take you to the video.
