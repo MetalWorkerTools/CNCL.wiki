@@ -3,8 +3,8 @@
 [CNCL](https://www.microsoft.com/store/apps/9P42TB5T697H) is optimized to run on a small 7" touch screen (tablet). The supported controllers are [GRBL](https://github.com/gnea/grbl/wiki), [GRBL-L](https://github.com/MetalWorkerTools/grbl-L), [GRBL-L-Mega](https://github.com/MetalWorkerTools/grbl-L-Mega), [grblHAL](https://github.com/terjeio/grblHAL/wiki), [Grbl_ESP32](https://github.com/bdring/Grbl_Esp32/wiki), or compatibles, free open source controllers based on affordable (Arduino) hardware. Check the hardware compatibility list for more information. The controller can be connected by USB, Bluetooth or a (Wi-Fi) network.  
 If you ever wanted to start with CNC, this is the easy and affordable way to do it.  
 [CNCL](https://www.microsoft.com/store/apps/9P42TB5T697H) is also provided as a 30 days trial version. The trial version is a full version without limitations. Check the License Information task for more information.
-
-[CNCL](https://www.microsoft.com/store/apps/9P42TB5T697H) is available from the Microsoft Store.
+[CNCL](https://www.microsoft.com/store/apps/9P42TB5T697H) is available from the Microsoft Store.  
+Thinking about a CNC rotary table, checkout [CNCR](https://www.microsoft.com/store/apps/9N7HPG47XK0G) from the Microsoft store.
 <p>&nbsp;</p> 
 
 ##  Version 2.3.71 is released on 06-2021:
