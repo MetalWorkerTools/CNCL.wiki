@@ -8,15 +8,23 @@ If you ever wanted to start with CNC, this is the easy and affordable way to do 
 [CNCL](https://www.microsoft.com/store/apps/9P42TB5T697H) is available from the Microsoft Store.
 <p>&nbsp;</p> 
 
-##  Version 2.3.69 03-2021 is released on 03-2021:
+##  Version 2.3.71 is released on 06-2021:
 ### New in this version:
 
-* Added turning a radius smaller than the workpiece radius to the Radius task for turning a contact angle bearing.
-* Added a check that Start Ø must be unequal to Home Ø.
-* Added a check that Start X/Z must be unequal to Home X/Z.
-* Added processing of CVC changes during AutoCut in the Threading SS task.
-* Made the description box in the SetupTools task wider.
-* Fixed bug trial license not working anymore.
+* I can’t get a new version released by Microsoft that has a trial option **and** usage license options. To avoid wasting any more time I have decided to drop the one year and permanent usage licenses. All current an new owners of an app license can use the app without limitations.
+* Added an Engraving task for engraving dials
+Mono space font, orientation left to right or Clockwise, limited characters 0123456789.,-+/ \"°Ø iI| ┤├
+For this task there is an instruction video. Select the Engraving task, press the help button and press the video icon. This will take you to the video.
+* Added a Form tool type for use in the GearCutter and TBelCutter turning task
+* Added a Tool selection option for the Grinding task.
+* Added a repeat option for the Grinding task when there is only one flute to grind.
+* Added Start X and Home X positions to the Grinding task.
+* Added an instruction video for the knurling task
+* Changed the line spacing calculation in the Knurling task to make the spacing independent of the knurling Angle.
+* Changed the rotation in the Knurling task to CCW to see the knurled lines better.
+* Changed the check for using a preferred tool for that task. An unpreferred tool has to be approved at every tool change for the selected task.
+* Disabled disconnecting when the app is suspended to avoid position loss when the app is used on a tablet.
+* Fixed TNRC for Chamfer inner turning not working any more.
 <p>&nbsp;</p>  
 
 ## Use [**Issues**](https://github.com/MetalWorkerTools/CNCL/issues) to report a bug or request a feature 
