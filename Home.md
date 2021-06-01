@@ -4,6 +4,7 @@
 If you ever wanted to start with CNC, this is the easy and affordable way to do it.  
 [CNCL](https://www.microsoft.com/store/apps/9P42TB5T697H) is also provided as a 30 days trial version. The trial version is a full version without limitations. Check the License Information task for more information.
 [CNCL](https://www.microsoft.com/store/apps/9P42TB5T697H) is available from the Microsoft Store.  
+
 Thinking about a CNC rotary table, checkout [CNCR](https://www.microsoft.com/store/apps/9N7HPG47XK0G) from the Microsoft store.
 <p>&nbsp;</p> 
 
