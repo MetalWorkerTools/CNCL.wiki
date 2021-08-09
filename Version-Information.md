@@ -1,3 +1,19 @@
+## Version 2.3.73 08-2021:
+* Added a rigid Tapping task. Press the YouTube button in the help screen for the instruction video.
+* Added an instruction video for the Drilling task.
+* Added delete row button to Playback task.
+* Added logging of the task name to the playback log to easier indentify playback commands.
+* Added showing playback comments during playback.
+* Added a TC (Tool Change) button to the Drilling and Tapping task.
+* Changed the display of filenames by showing their "friendly" name.
+* Changed knurling at 0° to knurl on both sides an infeed pass.
+* Optimized the knurling tool path for a 0° knurling angle.
+* Fixed bug not always calculating the number of knurls when the knurling angle changes.
+* Fixed bug in TBeltCutter task using the wrong MXL belt pitch.
+* Fixed bug not showing GRBL configuration values when starting in Setup Grbl task.
+* Fixed the header of the grbl settings in the Setup Grbl task
+* Fixed error in calculating Taper when the Taper Angle was changed by user
+
 ##  Version 2.3.71 06-2021:
 * I can’t get a new version released by Microsoft that has a trial option **and** usage license options. To avoid wasting any more time I have decided to drop the one year and permanent usage licenses. All current and new owners of an app license can use the app without limitations.
 * Added an Engraving task for engraving dials
