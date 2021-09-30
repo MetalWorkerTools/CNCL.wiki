@@ -6,7 +6,6 @@ Files and documentation can be downloaded [Download]()
 The CAD designs can be opened by (free software) [LibreCAD](https://sourceforge.net/projects/librecad) or [ProgeCAD](http://www.progesoft.com/en/products/progecad-smart)  
 The electronic designs by (free software) [Eagle](https://www.autodesk.com/products/eagle/free-download) or [Kicad](https://www.kicad-pcb.org)  
 
-The items marked * will be added soon  
 The items marked ** are needed for CNC conversion  
 The items marked *** are optional for CNC conversion (Stepper controlled threading, knurling, broaching)  
 
@@ -24,4 +23,3 @@ The items marked *** are optional for CNC conversion (Stepper controlled threadi
 - [Selecting a power supply](https://github.com/MetalWorkerTools/CNCL/tree/main/My%20Lathe/Selecting%20a%20Power%20Supply)
 - [Making a "quick fix" tool holder](https://github.com/MetalWorkerTools/CNCL/tree/main/My%20Lathe/Quick%20Change%20Tool%20Post)
 - [Adding proximity switches for spindle sync threading](https://github.com/MetalWorkerTools/CNCL/blob/main/My%20Lathe/SpindleSync/SpindleSync.pdf)
-- *Making a collet holder ER32 & J7316A
