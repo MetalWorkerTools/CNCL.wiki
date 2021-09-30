@@ -15,7 +15,7 @@ I have made a small Arduino firmware program [ESP8266Station](https://github.com
 The ESP8266Station firmware works in "Transparent Mode", It simply passes the data. Configuration is done by adjusting a few settings in the program before flashing. After flashing the firmware the module can be accessed by the HostName you set in the program. Read the [Wiki](https://github.com/MetalWorkerTools/ESP8266Station) for more information.
 
 ## Grbl Bluetooth connection
-The serial port on the Arduino can be used to connect a Bluetooth module. I tried the cheap, less than 3$ on eBay, HC05, HC04 and the SPP-C modules. All work well but the HC-05 module is my favorite because its fast communication and easy to configuration. To connect the Bluetooth module to the Arduino you need a [level converter](https://github.com/MetalWorkerTools/ESP8266Station).  
+The serial port on the Arduino can be used to connect a Bluetooth module. I tried the cheap, less than 3$ on eBay, HC05, HC04 and the SPP-C modules. All work well but the HC-05 module is my favorite because its fast communication and easy configuration. To connect the Bluetooth module to the Arduino you need a [level converter](https://github.com/MetalWorkerTools/ESP8266Station).  
 The Bluetooth communication can be tested using a program like **BT-serial**.
 
 ### Configuring Bluetooth 
