@@ -19,7 +19,7 @@ The items marked *** are optional for CNC conversion (Stepper controlled threadi
 - ** [Connection the steppers to TB6600 drivers](https://github.com/MetalWorkerTools/CNCL/tree/main/My%20Lathe/Connecting%20Steppers%20to%20drivers)
 - ** [Connecting the TB6600 drivers to the GRBL controller (Arduino)](https://github.com/MetalWorkerTools/CNCL/tree/main/My%20Lathe/Connecting%20Drivers%20To%20GRBL%20controller)
 - [Cooling the TB6600 drivers](https://github.com/MetalWorkerTools/CNCL/tree/main/My%20Lathe/Cooling%20the%20TB6600%20drivers)
-- [Adding wireless communication to the GRBL controller (ESP8266 station)](https://github.com/MetalWorkerTools/CNCL/tree/main/My%20Lathe/WireLess%20Connections)
+- [Adding wireless communication to the GRBL controller](https://github.com/MetalWorkerTools/ESP8266Station/wiki)
 - [Selecting a power supply](https://github.com/MetalWorkerTools/CNCL/tree/main/My%20Lathe/Selecting%20a%20Power%20Supply)
 - [Making a "quick fix" tool holder](https://github.com/MetalWorkerTools/CNCL/tree/main/My%20Lathe/Quick%20Change%20Tool%20Post)
 - [Adding proximity switches for spindle sync threading](https://github.com/MetalWorkerTools/CNCL/blob/main/My%20Lathe/SpindleSync/SpindleSync.pdf)
