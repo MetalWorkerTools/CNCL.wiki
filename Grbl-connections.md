@@ -8,16 +8,11 @@ WiFi is super fast and works very reliable in my 8m x 2m shop. For the WiFi conn
 There is also an Arduino (Uno and Mega) with an onboard ESP8266 module. This works really well and this is my preferred solution. It is supplied by [robotdyn](https://robotdyn.com/) and also available on eBay (search for UNO WiFi R3 ESP8266).  
 
 ## ESP8266 WiFi firmware
-The ESP8266 module [firmware](https://github.com/MetalWorkerTools/CNCL/tree/main/Grbl%20Connections/ESP8266Station%20Firmware) needs to be flashed with [firmware](https://github.com/MetalWorkerTools/CNCL/tree/main/Grbl%20Connections/ESP8266Station%20Firmware). This can be done by using the Arduino IDE and a cheap USB to Serial adapter. 
-I have made a small Arduino firmware program [ESP8266Station](https://github.com/MetalWorkerTools/CNCL/tree/main/Grbl%20Connections/ESP8266Station%20Firmware). This firmware supports MDNS and LLNMR so the WiFi module can be accessed by the HostName set in the program. Along with this program comes a small [manual](https://github.com/MetalWorkerTools/CNCL/blob/main/Grbl%20Connections/ESP8266Station.pdf) for flashing the [firmware](https://github.com/MetalWorkerTools/CNCL/tree/main/Grbl%20Connections/ESP8266Station%20Firmware) using the Arduino IDE.
+The ESP8266 module [firmware](https://github.com/MetalWorkerTools/ESP8266Station/wiki) needs to be flashed. This can be done by using the Arduino IDE and a cheap USB to Serial adapter. 
+I have made a small Arduino firmware program [ESP8266Station](https://github.com/MetalWorkerTools/ESP8266Station/wiki) for an ESP8266 Wi-Fi module. This firmware supports MDNS and LLNMR so the Wi-Fi module can be accessed by the HostName set in the program. Read the [Wiki](https://github.com/MetalWorkerTools/ESP8266Station/wiki) for flashing the [firmware](https://github.com/MetalWorkerTools/ESP8266Station/wiki) using the Arduino IDE.
  
 ## Configuring WiFi
 The ESP8266Station firmware works in "Transparent Mode", It simply passes the data. Configuration is done by adjusting a few settings in the program before flashing. After flashing the firmware the module can be accessed by the HostName you set in the program. Read the [manual](https://github.com/MetalWorkerTools/CNCL/blob/main/Grbl%20Connections/ESP8266Station.pdf) for more information.
-
-## USB to Serial adapter
-To flash the firmware on a ESP8266 WiFi or CHxx bluetooth module, you need an USB to Serial adapter. I use a CP2102 or CH340 module that you can buy for less than 2$ on eBay. These modules come with a 3V3 power supply you can use to power the ESP8266 or HC-0X module for configuration (only). 
-You can use 4 (Dupont) patch cables for the connection, but I also made a breakout board for the CP2101 module having an IDC6 (flat cable) connector that fits the breakout boards I made for the HC0X and ESP8266 modules. 
-
 
 ## Grbl Bluetooth connection
 The serial port on the Arduino can be used to connect a Bluetooth module. I tried the cheap, less than 3$ on eBay, HC05, HC04 and the SPP-C modules. All work well but the HC-05 module is my favorite because its fast communication and easy to configuration. To connect the Bluetooth module to the Arduino you need a [level converter](https://github.com/MetalWorkerTools/CNCL/wiki/Grbl-connections#level-converters).  
