@@ -1,3 +1,13 @@
+## Version 2.3.75 10-2021:
+* Improved threading synchronization for the Grbl-L and Grbl-L-Mega controllers. Update your firmware and read the [Grbl-L-Mega Wiki](https://github.com/MetalWorkerTools/grbl-L-Mega/wiki) for more information.
+* Added probing to the Drilling and Tapping task. Grbl-L users need to upgrade the Arduino Uno firmware to version 1.1g build 20210812 or higher. Read the _Setup Probing_ task help for more information.
+* Added an instruction video for the _Probing task_.
+* Added PlayBack support for _Drilling_, _Tapping _and _Probing_.
+* Added an option to postpone a tool change in the _Playback _task to avoid extra tool positioning when recording tasks for playback.
+* Added a feed/revolution indicator to the _GearCutter _and _Timingbelt _task.
+* Fixed bug importing playback comment lines twice.
+* Fixed bug flooding the grbl buffer when engraving chars in fast mode connected to an Arduino Uno.
+
 ## Version 2.3.73 08-2021:
 * Added a rigid Tapping task. Press the YouTube button in the help screen for the instruction video.
 * Added an instruction video for the Drilling task.
