@@ -9,7 +9,7 @@ Thinking about a CNC rotary table, checkout [CNCR](https://www.microsoft.com/sto
 
 ## Use [**Issues**](https://github.com/MetalWorkerTools/CNCL/issues) to report a bug or request a feature 
 
-##  Version [2.3.73](https://github.com/MetalWorkerTools/CNCL/wiki/Version-Information#version-2373-08-2021) is released on 08-2021.
+##  Version [2.3.75](https://github.com/MetalWorkerTools/CNCL/wiki/Version-Information#version-2375-10-2021) is released on 10-2021.
 
 
 
