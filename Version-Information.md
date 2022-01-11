@@ -1,7 +1,14 @@
+## Version 2.3.77 01-2022:
+* Added turning a radius cutter task.
+* Added sub menu's (Threading, FormCutters, Setups and Info) to the task list for easier navigation.
+* Added an [instruction video](https://youtu.be/6ZvTqmaJIvs) explaining the GearCutter task that is also suitable for the TbeltCutter and RadiusCutter task
+* Added menu item Version Info to show the version information.
+* Removed the option to disable the TNRC (Tool Nose Radius Compensation).
+
 ## Version 2.3.75 10-2021:
 * Improved threading synchronization for the Grbl-L and Grbl-L-Mega controllers. Update your firmware and read the [Grbl-L-Mega Wiki](https://github.com/MetalWorkerTools/grbl-L-Mega/wiki) for more information.
 * Added probing to the Drilling and Tapping task. Grbl-L users need to upgrade the Arduino Uno firmware to version 1.1g build 20210812 or higher. Read the _Setup Probing_ task help for more information.
-* Added an instruction video for the _Probing task_.
+* Added an [instruction video](https://youtu.be/tM7wMO8sAhg) for the _Probing task_.
 * Added PlayBack support for _Drilling_, _Tapping _and _Probing_.
 * Added an option to postpone a tool change in the _Playback _task to avoid extra tool positioning when recording tasks for playback.
 * Added a feed/revolution indicator to the _GearCutter _and _Timingbelt _task.
@@ -9,8 +16,8 @@
 * Fixed bug flooding the grbl buffer when engraving chars in fast mode connected to an Arduino Uno.
 
 ## Version 2.3.73 08-2021:
-* Added a rigid Tapping task. Press the YouTube button in the help screen for the instruction video.
-* Added an instruction video for the Drilling task.
+* Added a rigid Tapping task. Press the YouTube button in the help screen for the [instruction video](https://youtu.be/y3rAl7bmzv8).
+* Added an [instruction video](https://youtu.be/Hqc7B5DOiko) for the Drilling task.
 * Added delete row button to Playback task.
 * Added logging of the task name to the playback log to easier indentify playback commands.
 * Added showing playback comments during playback.
@@ -33,7 +40,7 @@ For this task there is an instruction video. Select the Engraving task, press th
 * Added a Tool selection option for the Grinding task.
 * Added a repeat option for the Grinding task when there is only one flute to grind.
 * Added Start X and Home X positions to the Grinding task.
-* Added an instruction video for the knurling task
+* Added an [instruction video](https://youtu.be/3FDKo7YlOWk) for the knurling task
 * Changed the line spacing calculation in the Knurling task to make the spacing independent of the knurling Angle.
 * Changed the rotation in the Knurling task to CCW to see the knurled lines better.
 * Changed the check for using a preferred tool for that task. An unpreferred tool has to be approved at every tool change for the selected task.
