@@ -1,3 +1,6 @@
+## Version 2.3.79 01-2022:
+* Fixed bug only showing COM3 serial device to connect.
+
 ## Version 2.3.77 01-2022:
 * Added turning a radius cutter task.
 * Added sub menu's (Threading, FormCutters, Setups and Info) to the task list for easier navigation.
