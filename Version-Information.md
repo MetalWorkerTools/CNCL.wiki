@@ -1,3 +1,15 @@
+## Version 2.3.81 04-2022:
+* Added a menu structure to the Select Device in the Setup task.
+* Added a video explaining the ThreadingSS task that is also suitable for the Threading task.
+* Show RPM in red when the RPM exceeds the feed rate in the ThreadingSS and TapTurningSS task
+* Changed SDTS button to SDT (Setup Depending Tasks)
+* Added engraving orientation 180° and 270 °
+* Added blue arrow in the displayed char to engrave, to show the engraving orientation
+* Added a helix angle to the Broaching task to broach or mill (using a milling tool in the tool post) helical gears.
+* Fixed bug not classifying some tool types as preferred in the engraving, knurling, gear cutter and timing belt cutter task.
+* Fixed bug Taper task Angle not displayed any more.
+
+
 ## Version 2.3.79 01-2022:
 * Fixed bug only showing COM3 serial device to connect.
 
