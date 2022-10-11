@@ -1,3 +1,20 @@
+## Version 2.3.83 04-2022:
+* Added a Grooving task. Press the YouTube button in the help screen for this task for an explaining video.
+* Added a check on spindle stopped before probing.
+* Added facing at the Z- side (Z+ direction) using a parting or Left handed tool.
+* Added the cutting speed (Vc) to the Threading task.
+* Added – and — to the engraving font so there are now 3 sizes of horizontal tic marks.
+* Added a Default button to set taper defaults, the Taper for all tapers and positions and diameters for DIN B and Morse tapers.
+* Added a Swap button to the Taper task to swap StartPositionZ with EndPositionZ.
+* Changed  taper turning so that at start, the cutting tool moves directly to the cutting position Z.
+* Changed the Goto Start behaviour of the Radius, GearCutter, TimingBeltCutter and RadiusCutter tasks to take into account the Tool Width when cutting at the Z- side.
+* Changed Engraving task from full cycle to engrave a line, to Remain, to engrave all remaining characters.
+* Fixed rare error message "referencing while machine is not idle" in the Setup task.
+* Fixed bug Autocuts not always starts at the first press of the button when Autocut passes is 1.
+* Fixed Some pictures in the PDF help file are not visible.
+
+
+
 ## Version 2.3.81 04-2022:
 * Added a menu structure to the Select Device in the Setup task.
 * Added a video explaining the ThreadingSS task that is also suitable for the Threading task.
