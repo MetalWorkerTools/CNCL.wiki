@@ -1,3 +1,23 @@
+## Version 2.3.85 12-2022:
+* Added an Axial pattern drilling task (DrillingPA). Read the chapter DrillingPA for more information. A video is in production.
+* Added an OPT button to popup a screen for calculating the Chamfer Depth in the Drilling tasks. Reed the chapter Setup Chamfer & CounterSink for more information.
+* Added RPM and Tool Bit Length to PlayBack information.
+* Added SPT button to SetupProbing and SetupTools Task.
+* Added a Cutter Ø to the GearCutter and TimingBelt Cutter Task.
+* Removed setting HomePositionZ in the ThreaddingSS task when using GPTS because this is not practical.
+* Changed probing to retract to Home position Z after a successful Probe to reduce the Z-axis travel.
+* Changed the calculation of the cutting speed on the Drill Ø in the Drilling task.
+* Changed to count to indexes +1 to get ToDo on zero.
+* Added Probe status to PlayBack task.
+* Added StockLength changes to PlayBack Log
+* Added always asking for a tool change at the start of PlayBack so the RPM is known and can be set.
+* Changed Playback so that after a successful Probe in Drilling task, there is a request to setup the spindle (turning).
+* Fixed bug some PC's configured to use a comma (,) as decimal separator (Country depended), are unable to connect to the controller.
+* Fixed bug not always updating the screen threading Infeed ° selection list when changing the thread type multiple times.
+* Fixed GPTS button in SetupTools not working any more.
+* Fixed rare message moving past home position in SetupTools task because End Ø was not recalculated always.
+* Fixed AutoCut not always starting in the TapTurning task.
+
 ## Version 2.3.83 04-2022:
 * Added a Grooving task. Press the YouTube button in the help screen for this task for an explaining video.
 * Added a check on spindle stopped before probing.
