@@ -1,4 +1,4 @@
-## Version 2.3.87 05-2022
+## Version 2.3.87 05-2023
 * Added a Radial pattern drilling task (_DrillingPR_). Read the chapter _DrillingPR _for more information.
 * Added feed/rev mode and a feed/min selection list box
 * Added a button to the _Setup Tools_ task to set the selected edit tool at the position of the current selected tool.
