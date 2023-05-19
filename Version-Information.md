@@ -1,3 +1,16 @@
+## Version 2.3.87 05-2022
+* Added a Radial pattern drilling task (_DrillingPR_). Read the chapter _DrillingPR _for more information.
+* Added feed/rev mode and a feed/min selection list box
+* Added a button to the _Setup Tools_ task to set the selected edit tool at the position of the current selected tool.
+* Added an Arbor Offset to calculate the _Max Arbor Ø_ to _GearCutter _and _TimingBeltCutter _tasks
+* Added a warning to set the spindle mode (position or turning) at the start of the program. This warning can be 
+disabled in the _Setup task_.
+* Added orange back ground warning when _feed/rev_ is greater than the width of cut for the selected tool nose radius 
+and cutting depth.
+* Added a _GotoNext _hole button in the _DrillingPR _and _DrillingPA _task.
+* Changed the _Goto Start_ and _Goto Home_ position at max rate to avoid moving in the unsafe direction first.
+* Fixed bug _Autocut depths_ not selectable when there is only 1 hole in _DrillingPA _task. 
+
 ## Version 2.3.85 12-2022:
 * Added an Axial pattern drilling task (DrillingPA). Read the chapter DrillingPA for more information. A video is in production.
 * Added an OPT button to popup a screen for calculating the Chamfer Depth in the Drilling tasks. Reed the chapter Setup Chamfer & CounterSink for more information.
@@ -176,90 +189,16 @@ See the task help for more information.
 * Fixed bug in Knurling tasks not cutting at the right cutting depth since release 2.3.39.
 * Fixed bug in Radius task when exceeding max cutting depth, sometimes the cutting positions where not calculated right.
 ## Version 2.3.41 12-2019:
-* Added an option to show all serial devices even those having exotic names.
-* Fixed bug unable to connect to Comports Higher than 19.
 Version 2.3.39 11-2019:
-* Released CNCR, software for controlling a rotary table, available in the Microsoft store.
-* Changed the GRBL-L software to support spindle sync threading on Arduino Uno hardware.
-* Added a feed/revolution indicator to the Facing, Turning, Taper, Parting and FeedZ task
-* Added check on the current spindle speed not exceeding the Z-axis maximum feed rate in the ThreadingSS task
-* Changed “parking after referencing” so the dial will show the position after referencing independent of the Backlash Compensation set.
-* Optimized the tool path in the knurling task to increase the knurling speed.
-* Fixed bug in backlash compensation not always applied in the SetupTools task.
-* Fixed bug in moving C axis during homing in ThreadingSS task
-* Fixed bug in the Threading task not recalculating when changing nut/bolt.
-* Fixed bug not always ending reference state due to rounding.
 ## Version 2.3.37 09-2019:
-* Added multistart threading using spindle synchronization. I made a grbl version (GRBL-L-Mega) that support this. See the task help for more information and the GRB-L-Mega Wiki (https://github.com/HuubBuis/grbl-L-Mega/wiki).
-* Changed the tool retraction in the ThreadingSS task to retract the Max Retract Limit set beyond Ø Start, to prevent the tool scratching the just treaded surface, when returning to the start position.
-* Reduced the time it takes to load the threading tasks.
-* Fixed a bug in setting the wrong pitch in the ThreadingSS task when TPI pitches are selected.
 ## Version 2.3.35 08-2019:
-* Added Threading using spindle synchronization. I made a grbl version (GRBL-L-Mega) that support this. See the task help for more information and the GRB-L-Mega Wiki (https://github.com/HuubBuis/grbl-L-Mega/wiki).
-* Changed the threading calculations to reduce the load time of the threading tasks.
-* Preserved the selected cut Nut/Bolt during threading size changes.
-* Fixed bug in Taper task not retracting enough at the end of a taper turning pass.
-* Found a (not so pretty) workaround for the on-screen keyboard covering the cuttingdepth edit box list on Windows 10, build 1903, 7” touch screens.
 ## Version 2.3.29 06-2019:
-* Added referencing using limit switches. For this to work you have to reflash the grbl controller. Check the Setup task help, for more information.
-* Added a link in the help screen to the GRBL-L GitHub version with compiler options set for use on a lathe. 
-* Added M12x1 to the ME threads in the threading task.
-* Extend the reporting of errors by showing the GRBL error descriptions.
-* Fixed bug not showing devices when there are more than six devices to choose from
 ## Version 2.3.25 05-2019:
-* Added a user settable tool retract limit (Setup task) to the facing and turning task to speedup turning.
-* Added M12x0.75 and M26x1 to the ME threads in the threading task.
-* Changed the AutoCuts calculations in the Parting taks to cut in one continues pass when no autocut cutting depths are selected.
-* Disabled all buttons during tool changes to prevent GRBL communication errors.
 ## Version 2.3.23 05-2019:
-* Added Tool Nose Radius Compensation to Gear Cutter task
-* Added watchdog timer to detect GRBL controller disconnecting.
-* Added J7316B collet to Taper task.
-* Added MT5 Taper to Taper task.
-* Added an option to automatically set the Tool Number in Setup Tools task.
-* Added a stock length field in the Facing and Parting Task.
-* Added a TargetLac (Target Length at Cut) field in facing task and a Mode button to select between TargetLac and Fac.Depth.
-* Updated the link to the support site.
-* Changed behavior of TotalizeZ in the Facing task when cutting in the Z+ direction to adjust Start Z by Total cut.
-* Removed L at Cut field from the Taper task.
-* Fixed bug in Auto Cut calculations showing error in the Threading task.
-* Fixed rounding errors (Collet tapers) in the Taper task.
 ## Version 2.3.21 03-2019:
-* Added when L at cut (Workpiece length) is changed in the Facing task, the Z-position can be automatically adjusted so that turning will start at the right place without repositioning the carriage.
-* Fixed bug repeat button not showing in the Broaching task when indexes is set to 0 or 1.
-* Changed the way Autocuts are calculated to avoid too shallow cuts. The Autocuts background will be red if the value of the “rest cut” is lower than the lowest Autocut value set!
 ## Version 2.3.19 02-2019:
-* Added option to Auto Connect at startup
-* Added Park Button to move the carriage away from the spindle by a user settable offset.
-* Added a configuration ID to the Setup that is shown above the Abort Button to make it easier to use multiple configurations.
-* Added a tool ID to the Tool Library and linked this tool ID in the Setup configuration to load the Tool Library last used in this Setup.
-* Changed TNRC behavior in the Facing task to prevent errors when facing a shoulder. Tool Nose Radius Compensation in the Facing task is disabled when the End Ø is not 0.
-* Changed GPTS button in the Setup Tools task to set Start Ø to Ø At Cut when previous task was a Turning task. This prevent errors when switching from the Turning task to the Setup Tools task.
-* Fixed bug in Inner Radius Turning not cutting the right way.
-* Fixed bug in Radius Turning not showing Max Cutting Depth anymore.
-* Fixed bug not saving the last Setup configuration before loading a new Setup configuration.
 ## Version 2.3.17 02-2019:
-* Build for Windows 10 version 1809.
-* Made the jog distance a global adjustable setting.
-* Added button to zero Z position in the Constant Feedrate task.
-* Increased playback data in the buffer to increase speed during PlayBack.
-* Changed PlayBack definition to support Mach3 (Added LF after CR).
-* Changed Stop Button text from Stop to Abort.
-* Corrected figure 7 + description in the turning gear cutter example.
-* Fixed Outside Diameter in Timing Belt Cutter Task not updated when changing settings.
-* Fixed Max Feedrate Z not read correctly from the GRBL controller.
-* Fixed Windows 10 version 1809 (10-2018) bug double tap not working any more.
-* Added button in Setup Task to select the GRBL interface.
 ## Version 2.3.15 01-2019:
-* Added tool nose radius compensation to the Chamfer task.
-* Added the OD (outer diameter of the gear blank) to the Gear Cutter task.
-* Added Jog Speed Control to the Play Back task.
-* Added the selected tool to the playback file when starting a playback recording.
-* Fixed bug in not updating calculated DP (Diametrical Pitch) in the gear cutter turning task.
-* Fixed bug in calculating the wrong Total Length value when Total Length was manual changed in the Facing task.
-* Fixed bug in erratic jogging after executing a Play Back task.
-* Changed the name from collet tapers from Coll to Collets in Taper task.
-* Changed range for setting ToolOffset Metric from ±9.99 to ±99.999 in Setup Tools task
 ## Version 2.3.13 12-2018:
 ## Version 2.3.11 11-2018:
 ## Version 2.3.9 09-2018:
