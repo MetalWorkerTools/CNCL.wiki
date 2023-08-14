@@ -1,3 +1,13 @@
+## Version 2.3.93 08-2023:
+* Added feed rate selection modes (feed/rev, feed/min slider, feed/min table) to appropriate tasks.
+* Added a popup to proceed after probing in the play PlayBack task so the spindle can be switched on.
+* Added a popup to inform about StockLength changes in the PlayBack task.
+* Added a select Turning task button to the Facing task. Read the Facing task help for more information.
+* Added a select Chamfer task button to the Turning task. Read the Turning task help for more information.
+* Added a select previous task button (SPT) to the Chamfer task. Read the Chamfer task help for more information.
+* Changed calculating drilling cutting depths by spreading the last cutting depths evenly.
+* Fixed bug referencing not working anymore
+
 ## Version 2.3.87/89 05-2023
 * Added a Radial pattern drilling task (_DrillingPR_). Read the chapter _DrillingPR _for more information.
 * Added feed/rev mode and a feed/min selection list box
