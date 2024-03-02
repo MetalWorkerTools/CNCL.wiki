@@ -4,7 +4,7 @@ I initially started threading using a stepper to drive the spindle (only during 
 
 Files and documentation can be downloaded [Download]()  
 The CAD designs can be opened by (free software) [LibreCAD](https://sourceforge.net/projects/librecad) or [ProgeCAD](http://www.progesoft.com/en/products/progecad-smart)  
-The electronic designs by (free software) [Eagle](https://www.autodesk.com/products/eagle/free-download) or [Kicad](https://www.kicad-pcb.org)  
+The electronic designs by (free software) [Eagle](https://www.autodesk.com/products/eagle/free-download) or [Kicad](https://www.kicad.org/)  
 
 The items marked ** are needed for CNC conversion  
 The items marked *** are optional for CNC conversion (Stepper controlled threading, knurling, broaching)  
