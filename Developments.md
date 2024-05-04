@@ -3,7 +3,7 @@ This information is preliminary and can be changed at any time without notificat
 * Tool path for low load coarse threading.
 * Spindle speed control.
 ### Planned  
-* Spindle speed control.
 * Expanding the Engraving task.
 * Automatic Tool Changer support. 
- 
+### Under investigation
+* Using a small gamepad controller as pendant
