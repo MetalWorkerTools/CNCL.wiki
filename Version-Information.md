@@ -1,3 +1,16 @@
+## Version 2.3.95 05-2024:
+* Added a Chuck Offset for easy chuck changing. See the Setup Chucks task for more information.
+* Added L/R hand threading to Threading task.
+* Added a Repeat Cycle  and Full Cycle button to the Grinding task. See the Grinding task for more information.
+* Added a target grinding depth to the Grinding task.
+* Added FeedMode to the Tap Turning, Broaching and Grinding task.
+* Added a tool type Description to the tool type selection in the Grinding task.
+* Changed the behavior of the GPTS button in the Chamfer task. When the previous task was Turning, Start Ø and Start Z are set to turning Ø at cut  and Start Z. At the second click to Ø  Start and End Z. This makes it easier to chamfer the 2 edges of a turned shoulder.
+* Removed the go Home button in the setup tools task because precise tool offsets can be better determined using the facing task. 
+* Redesigned the referencing code for faster referencing and tool changes.
+* Fixed showing Tool Bit type selection in the Taper and Tap Turning task.
+* Fixed jog feed rate zero when in step/rev mode and spindle is not turning.
+
 ## Version 2.3.93 08-2023:
 * Added feed rate selection modes (feed/rev, feed/min slider, feed/min table) to appropriate tasks.
 * Added a popup to proceed after probing in the play PlayBack task so the spindle can be switched on.
