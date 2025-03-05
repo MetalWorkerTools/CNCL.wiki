@@ -1,3 +1,15 @@
+## Version 2.3.97 03-2025:
+* Added threading Infeed mode  CCE to the Threading and ThreadingSS task. For more information, read the chapter “Constant Cutting Edge threading” (after the ThreadingSS task help). In future I will release a video explaining the CCE infeed mode in depth.
+* Added UNC #1..#4 threads and UNF #0..#4 threads to the Threading and ThreadingSS task.
+* Added a button to calculate the Step°  based on the number of holes in the Pattern Drilling Axial and Radial task.
+* Added display feed/rev to Radius Turning task.
+* Added FlexShaft jog buttons for the C-axis
+* Changed the Feed per Revolution and Feed Rate set point list to 20 items.
+* Changed the behavior of the Threading and ThreadingSS task SDT button (Set Depending Tasks Settings) to also set the total cutting depth of Facing, Turning and Chamfer task to zero.
+* Moved some infrequent used task specific settings to a separate Settings Screen that will popup when the "S" button is pressed.
+* Fixed selecting same next cutting depth did not change the actual next cutting depth.
+* Fixed calculating the wrong tool(bit) length after probing when the chuck was not the reference chuck (chuck offset-Z zero).
+
 ## Version 2.3.95 05-2024:
 * Added a Chuck Offset for easy chuck changing. See the Setup Chucks task for more information.
 * Added L/R hand threading to Threading task.
