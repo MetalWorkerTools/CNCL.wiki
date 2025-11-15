@@ -1,3 +1,13 @@
+## Version 2.3.99 11-2025:
+* Added spindle speed control (M3,M5) and constant surface speed.
+* Added option Continue or Cancel when at the first cut of a task, Total Cut is not zero.
+* Added option Retry or Cancel when spindle sync signal was active during probing.
+* Changed text Probe Status to Probe Active in playback task.
+* Changed Repeat Cycle button text to Auto Cut.
+* Changed text Length to BitLength in the Setup Tools task.
+* Changed the behavior of setup tasks to enable switching between setup tasks using the SPT button.
+* Fixed Error:22, Auto Cut feed rate not set when controller doesn't report feed rate set.
+
 ## Version 2.3.97 03-2025:
 * Added threading Infeed mode  CCE to the Threading and ThreadingSS task. For more information, read the chapter “Constant Cutting Edge threading” (after the ThreadingSS task help). In future I will release a video explaining the CCE infeed mode in depth.
 * Added UNC #1..#4 threads and UNF #0..#4 threads to the Threading and ThreadingSS task.
