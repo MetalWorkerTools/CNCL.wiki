@@ -15,7 +15,7 @@ I have made a small Arduino firmware program [ESP8266Station](https://github.com
 The ESP8266Station firmware works in "Transparent Mode", It simply passes the data. Configuration is done by adjusting a few settings in the program before flashing. After flashing the firmware the module can be accessed by the HostName you set in the program. Read the [Wiki](https://github.com/MetalWorkerTools/ESP8266Station) for more information.
 
 ## Grbl Bluetooth connection
-The serial port on the Arduino can be used to connect a Bluetooth module. I tried the cheap, less than 3$ on eBay, HC05, HC04 and the SPP-C modules. All work well but the HC-05 module is my favorite because its fast communication and easy configuration. To connect the Bluetooth module to the Arduino you need a [level converter](https://github.com/MetalWorkerTools/ESP8266Station).  
+The serial port on the Arduino can be used to connect a Bluetooth module. I tried the cheap, less than 3$ on eBay, HC05, HC04 and the SPP-C modules. All work well but the HC-05 module is my favorite because its fast communication and easy configuration. To connect the Bluetooth module to the Arduino you need a [level converter](https://github.com/MetalWorkerTools/CNCL/wiki/Grbl-connections#level-converter-and-breakout-boards).  
 The Bluetooth communication can be tested using a program like **BT-serial**.
 
 ### Configuring Bluetooth 
@@ -23,7 +23,7 @@ The Bluetooth modules needs to be configured (Baud rate). This can be done using
 program like CoolTerm. 
 
 ## Level converter and breakout boards
-The HC0X and ESP8266 modules accept max 3.3 volts inputs. A straight connection to the Arduino will destroy them. To connect these modules you need a level converter on the RX input of the modules. Because a mistake is done easy, I also use a level converter on the TX output of the modules. For easy connection I made [breakout boards](https://github.com/MetalWorkerTools/CNCL/tree/main/Grbl%20Connections) with level converters and an IDC6 (flat cable connector).   
+The HC0X and ESP8266 modules accept max 3.3 volts inputs. A straight connection to the Arduino will destroy them. To connect these modules you need a level converter on the RX input of the modules. Because a mistake is done easy, I also use a level converter on the TX output of the modules. For easy connection I made [breakout boards](https://github.com/MetalWorkerTools/CNCL/wiki/Grbl-connections#level-converter-and-breakout-boards) with level converters and an IDC6 (flat cable connector).   
 If can not make your own boards, buy a level converter they are cheap and easy to use. Buy the BOB-12009 from SparkFun or look on eBay. 
 
 ### Arduino  Uno Shield 
