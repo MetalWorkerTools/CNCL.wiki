@@ -1,7 +1,9 @@
-## Version 2.3.99 11-2025:
-* Added spindle speed control (M3,M5) and constant surface speed.
+## Version 2.3.101 11-2025:
+* Added spindle speed control (M3,M5) and constant surface speed. See the Setup Spindle task for more information and press the YouTube button 
+in the help screen for an explaining video.
 * Added option Continue or Cancel when at the first cut of a task, Total Cut is not zero.
 * Added option Retry or Cancel when spindle sync signal was active during probing.
+* Added a preferred calculation option for the Taper task.
 * Changed text Probe Status to Probe Active in playback task.
 * Changed Repeat Cycle button text to Auto Cut.
 * Changed text Length to BitLength in the Setup Tools task.
