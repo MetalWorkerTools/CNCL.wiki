@@ -13,7 +13,7 @@ GRBL-Mega | F | Arduino Mega 2560 R3 | U,1
 GRBL-L-Mega | F | Arduino Mega 2560 R3  | U
 GRBL-L-Mega | B | Arduino Mega 2560 R3 + RAMPS 1.6 shield | U
 GRBL-L-Mega | F | Arduino Mega 2560 Wi-Fi R3 RobotDyn | U,W
-Grbl_ESP32 | B | ESP32 WROOM devkit V01 | U,W,Bt,1
+Grbl_ESP32 | F | ESP32 WROOM devkit V01 | U,W,Bt,1
 grbl-HAL | B | ESP32 WROOM devkit V01 | U,2
 grbl-HAL | B | STM32F103C8T6 blue pill | U,2
 
