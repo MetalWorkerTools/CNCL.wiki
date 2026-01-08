@@ -1,4 +1,8 @@
-## Version 2.3.101 11-2025:
+## Version 2.3.101 01-2026:
+* Added a preferred calculation option for the Taper task.
+* Fixed This Hole drilling does not stop when Holes is set to 1 in the Pattern Drilling Radial task
+
+## Version 2.3.99 11-2025:
 * Added spindle speed control (M3,M5) and constant surface speed. See the Setup Spindle task for more information and press the YouTube button 
 in the help screen for an explaining video.
 * Added option Continue or Cancel when at the first cut of a task, Total Cut is not zero.
