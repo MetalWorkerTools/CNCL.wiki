@@ -1,23 +1,28 @@
-
- Controller software | Test | Board | Interface   
- --- | --- | --- | ---  
-GRBL | F | Arduino Uno R3 | U  
-GRBL | F | Arduino Uno R3 + ESP8266 | W,1
-GRBL | F | Arduino Uno R3 + HC04, HC05, SPP-C | Bt,1
-GRBL | F | Arduino Uno R3 Wi-Fi R3 RobotDyn | U,W,1
-GRBL-L | F | Arduino Uno R3 | U
-GRBL-L | F | Arduino Uno R3 + ESP8266 | W
-GRBL-L | F | Arduino Uno R3 + HC05, HC04, SPP-C | Bt
-GRBL-L | F | Arduino Uno R3 Wi-Fi R3 RobotDyn | U,W
-GRBL-Mega | F | Arduino Mega 2560 R3 | U,1
-GRBL-L-Mega | F | Arduino Mega 2560 R3  | U
-GRBL-L-Mega | B | Arduino Mega 2560 R3 + RAMPS 1.6 shield | U
-GRBL-L-Mega | F | Arduino Mega 2560 Wi-Fi R3 RobotDyn | U,W
-Grbl_ESP32 | F | ESP32 WROOM devkit V01 | U,W,Bt,1
-grbl-HAL | B | ESP32 WROOM devkit V01 | U,2
-grbl-HAL | B | STM32F103C8T6 blue pill | U,2
+updated for upcoming CNCL release
+ Firmware | Version | Threading | Test | Board | Interface   
+ --- | --- | --- | --- | ---  | --- 
+uCNC | V1.17.1 | Y | F | Raspberry RP2040 | Wc 
+uCNC | V1.17.2 | Y | F | STM STM32F103 | Wc 
+uCNC | V1.17.1 | Y | F | Atmel SAMD21 | Wc 
+uCNC | V1.16.6 | Y | F | Espressif ESP32 | Wc 
+uCNC | V1.17.2 | Y | F | Arduino Mega 2560 R3 | Wc
+GRBL-L | V1.3 | Y | F | Arduino Uno R3 | U
+GRBL-L | V1.3 | Y | F | Arduino Uno R3 + ESP8266 | W
+GRBL-L | V1.3 | Y | F | Arduino Uno R3 + HC05, HC04, SPP-C | Bt
+GRBL-L | V1.3 | Y | F | Arduino Uno R3 Wi-Fi R3 RobotDyn | U,Wc
+GRBL-L-Mega | V1.3 | Y | F | Arduino Mega 2560 R3  | U
+GRBL-L-Mega | V1.3 | Y | B | Arduino Mega 2560 R3 + RAMPS 1.6 shield | U
+GRBL-L-Mega | V1.3 | Y | F | Arduino Mega 2560 Wi-Fi R3 RobotDyn | U,Wc
+GRBL | V1.1h |  N |  F | Arduino Uno R3 | U  
+GRBL | V1.1h | N | F | Arduino Uno R3 + ESP8266 | W,1
+GRBL | V1.1h | N | F | Arduino Uno R3 + HC04, HC05, SPP-C | Bt
+GRBL | V1.1h | N | F | Arduino Uno R3 Wi-Fi R3 RobotDyn | U,Wc
+GRBL-Mega | V1.1F | N | F | Arduino Mega 2560 R3 | U,1
+Grbl_ESP32 | 1.3a | N | F | ESP32 WROOM devkit V01 | U,W,Bt
+grbl-HAL | ?? | N | B | ESP32 WROOM devkit V01 | U
+grbl-HAL | ?? | N | B | STM32F103C8T6 blue pill | U
 
 F=Fully tested	B=Bench tested  
-U=USB	Bt=Bluetooth	W=Wi-Fi  
-1=Controller doesn’t support threading
-2=Controller currently doesn’t support threading
+U=USB	W=WiFi
+Wc=Wifi using serial to WiFi converter 
+Bt=Bluetooth using serial to Bluetooth converter
