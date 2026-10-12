@@ -1,6 +1,6 @@
 updated for upcoming CNCL release that supports uCNC and 32 bit boards
  Firmware | Version | Threading | Test | Board | Interface   
- --- | --- | --- | --- | ---  | --- 
+ :--- | :--- | :--- | :--- | :---  | :--- 
 uCNC | V1.17.1 | Y | F | Raspberry RP2040 | Wc 
 uCNC | V1.17.2 | Y | F | STM STM32F103 | Wc 
 uCNC | V1.17.1 | Y | F | Atmel SAMD21 | Wc 
