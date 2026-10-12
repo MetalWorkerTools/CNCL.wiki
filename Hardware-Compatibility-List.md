@@ -4,7 +4,7 @@ updated for upcoming CNCL release
 uCNC | V1.17.1 | Y | F | Raspberry RP2040 | Wc 
 uCNC | V1.17.2 | Y | F | STM STM32F103 | Wc 
 uCNC | V1.17.1 | Y | F | Atmel SAMD21 | Wc 
-uCNC | V1.16.6 | Y | F | Espressif ESP32 | Wc 
+uCNC | V1.16.6 | Y | F | Espressif ESP32 | W 
 uCNC | V1.17.2 | Y | F | Arduino Mega 2560 R3 | Wc
 GRBL-L | V1.3 | Y | F | Arduino Uno R3 | U
 GRBL-L | V1.3 | Y | F | Arduino Uno R3 + ESP8266 | W
