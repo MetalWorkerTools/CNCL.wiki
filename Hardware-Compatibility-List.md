@@ -19,6 +19,7 @@ GRBL | V1.1h | N | F | Arduino Uno R3 + HC04, HC05, SPP-C | Bt
 GRBL | V1.1h | N | F | Arduino Uno R3 Wi-Fi R3 RobotDyn | U,Wc
 GRBL-Mega | V1.1F | N | F | Arduino Mega 2560 R3 | U,1
 Grbl_ESP32 | 1.3a | N | F | ESP32 WROOM devkit V01 | U,W,Bt
+FluidNC | v4.0.1 | N | F | ESP32 WROOM devkit V01 | W
 grbl-HAL | ?? | N | B | ESP32 WROOM devkit V01 | U
 grbl-HAL | ?? | N | B | STM32F103C8T6 blue pill | U
 
