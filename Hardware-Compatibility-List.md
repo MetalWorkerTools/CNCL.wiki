@@ -12,7 +12,7 @@ GRBL-L-Mega | v1.3 | Y | F | Arduino Mega 2560 R3 | U
 GRBL-L-Mega | v1.3 | Y | B | Arduino Mega 2560 R3 + RAMPS 1.6 shield | U
 GRBL-L-Mega | v1.3 | Y | F | Arduino Mega 2560 Wi-Fi R3 RobotDyn | U,W
 GRBL | v1.1h | N | F | Arduino Uno R3 | U,We,Bte  
-GRBL | v1.1h | N | F | Arduino Uno R3 Wi-Fi R3 RobotDyn | U,Wc
+GRBL | v1.1h | N | F | Arduino Uno R3 Wi-Fi R3 RobotDyn | U,W
 GRBL-Mega | v1.1F | N | F | Arduino Mega 2560 R3 | U
 Grbl_ESP32 | v1.3a | N | F | ESP32 WROOM devkit V01 | U,W,Bt
 FluidNC | v4.0.1 | N | F | ESP32 WROOM devkit V01 | W
@@ -21,8 +21,10 @@ grbl-HAL |  | N | B | STM32F103C8T6 blue pill | U
 
 F=Fully tested  
 B=Bench tested  
-U=USB	W=WiFi   Bt=Bluetooth 
-Wc=Wifi external serial to WiFi converter (ESP8266)  
-Bt=Bluetooth external serial to Bluetooth converter (HC04, HC05, SPP-C)  
+U=USB  
+W=WiFi (onboard)  
+We=Wifi external serial to WiFi converter (ESP8266)  
+Bt=Bluetooth (onboard)    
+Bte=Bluetooth external serial to Bluetooth converter (HC04, HC05, SPP-C)  
 
 Seems the latest unbranded Chinese Arduino Mega 2560 Wi-Fi R3 boards have an unreliable WiFi. I now use an external ESP8266 based WiFi board.
