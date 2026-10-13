@@ -1,4 +1,4 @@
-updated for upcoming CNCL release that supports uCNC and 32 bit boards
+updated for upcoming CNCL release that supports 32 bit boards uCNC and FluidNC
  Firmware | Version | Threading | Test | Board | Interface   
  :--- | :--- | :--- | :--- | :---  | :--- 
 uCNC | V1.17.1 | Y | F | Raspberry RP2040 | Wc 
