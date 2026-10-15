@@ -19,7 +19,7 @@ FluidNC | v4.0.1 | N | F | ESP32 WROOM devkit V01 | W
 grbl-HAL |  | N | B | ESP32 WROOM devkit V01 | U
 grbl-HAL |  | N | B | STM32F103C8T6 blue pill | U
 
-F=Fully tested  
+F=Full test on the lathe  
 B=Bench tested  
 U=USB  
 W=WiFi (onboard)  
