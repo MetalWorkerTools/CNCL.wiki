@@ -16,7 +16,7 @@ GRBL | v1.1h | N | F | Arduino Uno R3 Wi-Fi R3 RobotDyn | U,W
 GRBL-Mega | v1.1F | N | F | Arduino Mega 2560 R3 | U
 Grbl_ESP32 | v1.3a | N | F | ESP32 WROOM devkit V01 | U,W,Bt
 FluidNC | v4.0.1 | N | F | ESP32 WROOM devkit V01 | W
-grbl-HAL | 20261008 | N | F | ESP32 WROOM devkit V01 | U,W
+grbl-HAL | 20261008 | N | B | ESP32 WROOM devkit V01 | U
 grbl-HAL | 20211103 | N | B | STM32F103C8T6 blue pill | U
 
 F=Full test on the lathe  
