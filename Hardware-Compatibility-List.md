@@ -6,7 +6,7 @@ uCNC | v1.17.2 | Y | F | STM | STM32F103C8T6 blue pill | We
 uCNC | v1.16.6 | Y | F | Espressif | ESP32 WROOM devkit V01 | W  
 uCNC | v1.17.1 | Y | F | Atmel | SAMD21 | We 
 uCNC | v1.17.2 | Y | F | Atmel | Arduino Mega 2560 R3 | We
-GRBL-L | v1.3 | Y | F | Atmel | Arduino Uno R3 | U, We, Bte
+GRBL-L | v1.3 | Y | F | Atmel | Arduino Uno R3 | U,We,Bte
 GRBL-L | v1.3 | Y | F | Atmel | Arduino Uno R3 Wi-Fi R3 RobotDyn | U,W
 GRBL-L-Mega | v1.3 | Y | F | Atmel | Arduino Mega 2560 R3 | U
 GRBL-L-Mega | v1.3 | Y | B | Atmel | Arduino Mega 2560 R3 + RAMPS 1.6 shield | U
