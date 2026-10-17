@@ -4,7 +4,7 @@ updated for upcoming CNCL release that supports 32 bit boards running uCNC, Flui
 uCNC | v1.17.1 | Y | F | Raspberry RP2040 | We 
 uCNC | v1.17.2 | Y | F | STM STM32F103 | We 
 uCNC | v1.17.1 | Y | F | Atmel SAMD21 | We 
-uCNC | v1.16.6 | Y | F | Espressif ESP32 | W 
+uCNC | v1.16.6 | Y | F | Espressif ESP32 WROOM devkit V01 | W 
 uCNC | v1.17.2 | Y | F | Arduino Mega 2560 R3 | We
 GRBL-L | v1.3 | Y | F | Arduino Uno R3 | U, We, Bte
 GRBL-L | v1.3 | Y | F | Arduino Uno R3 Wi-Fi R3 RobotDyn | U,W
