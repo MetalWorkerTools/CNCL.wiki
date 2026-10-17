@@ -1,5 +1,6 @@
 [CNCL Home](https://github.com/MetalWorkerTools/CNCL/wiki)  
 [Hardware Compatibility List](https://github.com/MetalWorkerTools/CNCL/wiki/Hardware-Compatibility-List)  
+[Hardware threading information](https://github.com/MetalWorkerTools/CNCL/wiki/Threading-encoder-information:)
 [Version Information](https://github.com/MetalWorkerTools/CNCL/wiki/Version-Information)  
 [Developments](https://github.com/MetalWorkerTools/CNCL/wiki/Developments)  
 [Known Issues](https://github.com/MetalWorkerTools/CNCL/wiki/Known-issues)  
