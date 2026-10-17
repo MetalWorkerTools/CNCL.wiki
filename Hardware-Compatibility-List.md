@@ -2,7 +2,7 @@ updated for upcoming CNCL release that supports 32 bit boards running uCNC, Flui
  Firmware | Version | Threading | Test | Board | Interface   
  :--- | :--- | :--- | :--- | :---  | :--- 
 uCNC | v1.17.1 | Y | F | Raspberry RP2040 | We 
-uCNC | v1.17.2 | Y | F | STM STM32F103 | We 
+uCNC | v1.17.2 | Y | F | STM STM32F103C8T6 blue pill | We 
 uCNC | v1.17.1 | Y | F | Atmel SAMD21 | We 
 uCNC | v1.16.6 | Y | F | Espressif ESP32 WROOM devkit V01 | W 
 uCNC | v1.17.2 | Y | F | Arduino Mega 2560 R3 | We
