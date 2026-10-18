@@ -6,6 +6,7 @@ The easiest way to connect the GRB controller to a computer (tablet) is using an
 ## Grbl Wi-Fi connection
 WiFi is super fast and works very reliable in my 8m x 2m shop. For the WiFi connection I use an ESP8266 module (less then 3$ on eBay).  
 There is also an Arduino (Uno and Mega) with an onboard ESP8266 module. This works really well and this is my preferred solution. It is supplied by [robotdyn](https://robotdyn.com/) and also available on eBay (search for UNO WiFi R3 ESP8266).  
+I seems that the **latest (2025) unbranded** Arduino-Mega WiFi combi boards have an unreliable WiFi setup. I now use external ESP8266 based WiFi boards.  
 
 ### ESP8266 Wi-Fi firmware
 The ESP8266 module [firmware](https://github.com/MetalWorkerTools/ESP8266Station/wiki) needs to be flashed. This can be done by using the Arduino IDE and a cheap USB to Serial adapter. 
