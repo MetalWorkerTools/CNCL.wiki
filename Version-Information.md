@@ -1,3 +1,14 @@
+# Upcoming release information:
+##  Version 2.4.1 10-2026:
+* Added support for uCNC firmware that supports threading (https://github.com/Paciente8159/uCNC).
+* Added support for FluidNC firmware.
+* Added Camera threads UNC 1/4 and UNC 3/8 to the Threading tasks.
+* Added a button to calculate the hole spacing in the Pattern Drilling Axial task.
+* Fixed backlash compensation when jogging not always working correctly
+* Fixed FeedPerRev should be unselectable if actual RPM can't be read and RPM is set manual
+* Fixed threading does not finish when CCE mode is selected, start is pressed and than finish is pressed.
+
+
 ## Version 2.3.101 01-2026:
 * Added a preferred calculation option for the Taper task.
 * Fixed This Hole drilling does not stop when Holes is set to 1 in the Pattern Drilling Radial task
