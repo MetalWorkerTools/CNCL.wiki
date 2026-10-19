@@ -1,4 +1,5 @@
-Some firware needs a specific compiler setup to make the firmware more compatible with the original Grbl firmware. I will make a video showing how to use the uCNC web config.  
+Some firmware needs a specific compiler setup to make the firmware more compatible with the original Grbl firmware. I will make a video showing how to use the uCNC web config.  
+There is more compatible firmware but testing them all is not feasible.  
 
 ## [GRBL-L](https://github.com/MetalWorkerTools/grbl-L)  
 No specific setup needed.  
