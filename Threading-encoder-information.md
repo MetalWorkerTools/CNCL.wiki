@@ -1,7 +1,7 @@
 For threading, an encoder with an index pulse is needed. A single index pulse encoder (1 PPR) can be enough if the lathe motor has enough torque to keep the RPM constant during threading. A 1 PPR encoder is **only** supported by GRBL-L and GRBL-L-Mega firmware.  
 
 Every controller firmware has a minimum, maximum and optimal encoder resolution. Using an encoder that has a higher PPR than the optimal value will decrease threading accuracy. 
-The minimum, maximum and optimal PPR values are measured (bench tested) while simulating a lathe threading pass. I found that the optimal PPR depends on the used firmware used, not the board. 
+The minimum, maximum and optimal PPR values are measured (bench tested) while simulating a lathe threading pass. I found that the optimal PPR depends on the used firmware used, not the processing power of the board. 
 
 **Encoder resolution (PPR):**
 Firmware | Min | Max | Optimal     
