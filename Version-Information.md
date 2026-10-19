@@ -1,4 +1,3 @@
-# Upcoming release information:
 ##  Version 2.4.1 10-2026:
 * Added support for uCNC firmware that supports threading (https://github.com/Paciente8159/uCNC).
 * Added support for FluidNC firmware.
