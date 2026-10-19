@@ -9,7 +9,7 @@ There is also an Arduino (Uno and Mega) with an onboard ESP8266 module. This wor
 I seems that the **latest (2025) unbranded** Arduino-Mega WiFi combi boards have an unreliable WiFi setup. I now use external ESP8266 based WiFi boards.  
 
 ### ESP8266 Wi-Fi firmware
-The ESP8266 module [firmware](https://github.com/MetalWorkerTools/ESP8266Station/wiki) needs to be flashed. This can be done by using the Arduino IDE and a cheap USB to Serial adapter. 
+The ESP8266 module [firmware](https://github.com/MetalWorkerTools/ESP8266Station/wiki) needs to be flashed. This can be done by using the Arduino IDE and a cheap USB to Serial adapter. If you use an ESP8266 board, you can upload firmware using an USB connection.  
 I have made a small Arduino firmware program [ESP8266Station](https://github.com/MetalWorkerTools/ESP8266Station) for an ESP8266 Wi-Fi module. This firmware supports MDNS and LLNMR so the Wi-Fi module can be accessed by the HostName set in the program. Read the [Wiki](https://github.com/MetalWorkerTools/ESP8266Station/wiki) for flashing the [firmware](https://github.com/MetalWorkerTools/ESP8266Station) using the Arduino IDE.
  
 ### Configuring Wi-Fi
