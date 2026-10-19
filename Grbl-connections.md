@@ -23,9 +23,10 @@ The Bluetooth communication can be tested using a program like **BT-serial**.
 The Bluetooth modules needs to be configured (Baud rate). This can be done using the Arduino and a [Level converter](https://github.com/MetalWorkerTools/CNCL/wiki/Grbl-connections#level-converter-and-breakout-boards), but it is easier to use a USB to serial adapter and a terminal 
 program like CoolTerm. 
 
-## Level converter and breakout boards
+## Logic level converter and breakout boards
 The HC0X and ESP8266 modules accept max 3.3 volts inputs. A straight connection to the Arduino will destroy them. To connect these modules you need a level converter on the RX input of the modules. Because a mistake is done easy, I also use a level converter on the TX output of the modules. For easy connection I made [breakout boards](https://github.com/MetalWorkerTools/CNCL/wiki/Grbl-connections#level-converter-and-breakout-boards) with level converters and an IDC6 (flat cable connector).   
-If can not make your own boards, buy a level converter they are cheap and easy to use. Buy the BOB-12009 from SparkFun or look on eBay. 
+If can not make your own boards, buy a logic level converter they are cheap and easy to use. Buy the BOB-12009 from SparkFun or look on eBay for the kind of board I currently use.  
+![alt](https://github.com/MetalWorkerTools/CNCL/blob/main/Images/Bidirectional%20logic%20level%20converter.jpg)
 
 ### Arduino  Uno Shield 
 For the Arduino I made a [Shield](https://github.com/MetalWorkerTools/ESP8266Station) for connecting the stepper drivers and added an IDC6 connector for connecting a wireless (Bluetooth or Wi-Fi) module. 
