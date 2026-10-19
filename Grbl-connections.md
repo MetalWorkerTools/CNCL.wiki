@@ -13,7 +13,7 @@ The ESP8266 module [firmware](https://github.com/MetalWorkerTools/ESP8266Station
 I have made a small Arduino firmware program [ESP8266Station](https://github.com/MetalWorkerTools/ESP8266Station) for an ESP8266 Wi-Fi module. This firmware supports MDNS and LLNMR so the Wi-Fi module can be accessed by the HostName set in the program. Read the [Wiki](https://github.com/MetalWorkerTools/ESP8266Station/wiki) for flashing the [firmware](https://github.com/MetalWorkerTools/ESP8266Station) using the Arduino IDE.
  
 ### Configuring Wi-Fi
-The ESP8266Station firmware works in "Transparent Mode", It simply passes the data. Configuration is done by adjusting a few settings in the program before flashing. After flashing the firmware the module can be accessed by the HostName you set in the program. Read the [Wiki](https://github.com/MetalWorkerTools/ESP8266Station) for more information.
+The ESP8266Station firmware works in "Transparent Mode", It simply passes the data. Configuration is done by adjusting a few settings in the program before flashing. After flashing the firmware, the module can be accessed by the HostName you set in the program. Read the [Wiki](https://github.com/MetalWorkerTools/ESP8266Station) for more information.
 
 ## Grbl Bluetooth connection
 The serial port on the Arduino can be used to connect a Bluetooth module. I tried the cheap, less than 3$ on eBay, HC05, HC04 and the SPP-C modules. All work well but the HC-05 module is my favorite because its fast communication and easy configuration. To connect the Bluetooth module to the Arduino you need a [level converter](https://github.com/MetalWorkerTools/CNCL/wiki/Grbl-connections#level-converter-and-breakout-boards).  
