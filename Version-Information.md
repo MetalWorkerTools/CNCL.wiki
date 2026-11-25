@@ -1,3 +1,14 @@
+##  Version 2.4.3 11-2026:
+* Added a Facing button to the Setup task for easy selecting the Facing task after setup.
+* Added a Chamfer button to the Taper task for easy selecting the Chamfer task to chamfer the tip of the taper.
+* Added Chinese D-bit grinder tapers (HBM-U5) to the preset tapers.
+* Added Chinese D-bit grinder Thread sizes to the preset threads.
+* Added CSS to the turning task.
+* Added setting Start Z and End Z when setting defaults for selected taper
+* Fixed pressing Repeat when start conditions aren't met, freezes the "running" state and an ABORT was needed to made the app responsive again.
+* Fixed slow aborts when just starting a pass was canceled.
+
+
 ##  Version 2.4.1 10-2026:
 * Added support for uCNC firmware that supports threading (https://github.com/Paciente8159/uCNC).
 * Added support for FluidNC firmware.
