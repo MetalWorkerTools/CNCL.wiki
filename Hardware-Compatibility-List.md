@@ -1,7 +1,7 @@
  Firmware | Version | Threading | Test | Prossessor | Board | Interface   
  :--- | :--- | :--- | :--- | :---  | :--- | :---  
 uCNC | v1.17.4 | Y | F | Raspberry | RP2040 | We 
-uCNC | v1.17.2 | Y | F | STM | STM32F103C8T6 blue pill | We 
+uCNC | v1.17.4 | Y | F | STM | STM32F103C8T6 blue pill | We 
 uCNC | v1.17.3 | Y | F | Espressif | ESP32 WROOM devkit V01 | W  
 uCNC | v1.17.4 | Y | F | Atmel | SAMD21 | We 
 uCNC | v1.17.2 | Y | F | Atmel | Arduino Mega 2560 R3 | We
